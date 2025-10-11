@@ -4,7 +4,7 @@ const reviews = [
     name: "Pranay Gupta",
     job: "Software Engineer",
     image:
-      "https://aeccc.targettechnology.in/static/media/PranayGupta.f3c530b7630ba8efb2ab.jpg",
+      "https://c8.alamy.com/comp/P53H48/software-developers-sitting-at-office-working-on-computers-happy-application-developer-working-on-a-laptop-in-office-with-his-colleagues-in-the-backg-P53H48.jpg",
     text: "I have had the pleasure of working with this team on several projects, and I am consistently impressed with their technical expertise and ability to deliver quality solutions on time and within budget. They are a true partner and an asset to any project.",
   },
   {
@@ -12,7 +12,7 @@ const reviews = [
     name: "Abir Pal",
     job: "Graphic Designer",
     image:
-      "https://aeccc.targettechnology.in/static/media/AbirPal.574a09ad7cb325853b29.jpg",
+      "https://media.istockphoto.com/id/1415537841/photo/asian-graphic-designer-working-in-office-artist-creative-designer-illustrator-graphic-skill.jpg?s=612x612&w=0&k=20&c=Cot30JpGiYsAA0SdsNtusecbHTKu_fyMBi1BT5i8GyY=",
     text: "I have been working with this company for several years now, and I have always been impressed with their creativity and attention to detail. They are true professionals who take pride in their work and always go above and beyond to deliver exceptional results.",
   },
   {
@@ -20,7 +20,7 @@ const reviews = [
     name: "Soumya Banerjee",
     job: "Marketing Manager",
     image:
-      "https://aeccc.targettechnology.in/static/media/SoumyaBanerjee.2e2521d6029842435080.jpg",
+      "https://media.gettyimages.com/id/1401557224/photo/confident-businesswoman-in-modern-office.jpg?s=612x612&w=gi&k=20&c=gKQUaXvxUbYCYbh3y-M4kMaeXy3TeDdfexMTcPOjUSg=",
     text: "I am thrilled with the results of our recent marketing campaign, and it wouldn't have been possible without the hard work and dedication of the entire team. Thank you for your exceptional work!",
   },
   {
@@ -28,14 +28,14 @@ const reviews = [
     name: "Saikat Mukherjee",
     job: "Content Strategist",
     image:
-      "https://aeccc.targettechnology.in/static/media/SaikatMukherjee.033310703edff52d0532.jpg",
+      "https://cdn.sourceflow.co.uk/__gallery/0388eaec-988a-4d57-aff8-1d777010d6c3",
     text: "I have worked with many content creators over the years, but none have impressed me as much as this team. They have a knack for crafting compelling and engaging content that resonates with our audience and drives real results. I highly recommend them!",
   },
   {
     id: 5,
     name: "Aritra Biswas",
     job: "Data Analyst",
-    image: "https://avatars.githubusercontent.com/u/93366359?v=4",
+    image: "https://media.istockphoto.com/id/1500461725/photo/businesswoman-presenting-in-a-modern-office-meeting-room.jpg?s=612x612&w=0&k=20&c=jW6nRrOeB03NolD5BlLtVSQVrzh5xulhQ91ds7zNTjE=",
     text: "I had the opportunity to work with this team on a data analysis project, and I was impressed with their attention to detail and their ability to work with complex datasets. They provided valuable insights that helped us make informed business decisions. It was a pleasure working with them.",
   },
 ];
